@@ -1,0 +1,30 @@
+# Python 虚拟环境
+.venv/
+venv/
+
+# 私密环境变量
+.env
+.env.*
+!.env.example
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 工具缓存和临时文件
+.uv-cache/
+.tmp/
+
+# 每次运行生成的调研结果
+outputs/*
+!outputs/.gitkeep
+
+# 本地构建临时目录
+.codex_build/
+
+# IDE 配置，可按需删除
+.vscode/
+.idea/
+
+deliverables/
